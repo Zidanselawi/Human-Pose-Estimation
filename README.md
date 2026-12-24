@@ -79,6 +79,4 @@ The example scripts use local video paths. Make sure the referenced media files 
 
 ## Notes
 
-- This repository is an educational computer-vision project and a demonstration of pose-based activity tracking.
-- The biceps-curl counter uses fixed angle thresholds; results may vary with camera placement and individual movement.
-- This README documents the current project structure and behavior. The source code has not been changed as part of this documentation work.
+This repository provides practical examples of human pose landmark detection and pose-based activity tracking.
