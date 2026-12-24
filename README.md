@@ -10,7 +10,7 @@ A real-time human pose estimation project built with **Python**, **OpenCV**, and
 - Calculate angles between selected body landmarks.
 - Display pose landmarks and frame-rate information.
 - Track biceps-curl repetitions using arm-angle measurements.
-- Organize pose detection functionality in a reusable \`PoseDetector\` class.
+- Organize pose detection functionality in a reusable `PoseDetector` class.
 
 ## Technology Stack
 
@@ -21,7 +21,7 @@ A real-time human pose estimation project built with **Python**, **OpenCV**, and
 
 ## Project Structure
 
-\`\`\`text
+```text
 .
 ├── AiTrainer/
 │   ├── 1.jpg
@@ -41,16 +41,16 @@ A real-time human pose estimation project built with **Python**, **OpenCV**, and
 ├── PoseEstimationModule.py
 ├── requirements.txt
 └── README.md
-\`\`\`
+```
 
 ## Main Scripts
 
 | File | Description |
 |---|---|
-| \`PoseEstimationMin.py\` | Basic pose landmark detection and visualization using MediaPipe Pose. |
-| \`OurAwesomePoseProject.py\` | Uses the \`PoseDetector\` module to retrieve and display a selected body landmark. |
-| \`PoseEstimationModule.py\` | Contains the reusable \`PoseDetector\` class for pose detection, landmark position retrieval, and angle calculation. |
-| \`AiTrainerproject.py\` | Implements a biceps-curl repetition counter based on arm-angle measurements. |
+| `PoseEstimationMin.py` | Basic pose landmark detection and visualization using MediaPipe Pose. |
+| `OurAwesomePoseProject.py` | Uses the `PoseDetector` module to retrieve and display a selected body landmark. |
+| `PoseEstimationModule.py` | Contains the reusable `PoseDetector` class for pose detection, landmark position retrieval, and angle calculation. |
+| `AiTrainerproject.py` | Implements a biceps-curl repetition counter based on arm-angle measurements. |
 
 ## Getting Started
 
@@ -58,39 +58,39 @@ A real-time human pose estimation project built with **Python**, **OpenCV**, and
 
 The sample MP4 videos are tracked with Git LFS. Install Git LFS and initialize it before cloning the repository.
 
-\`\`\`bash
+```bash
 git lfs install
-\`\`\`
+```
 
 ### 2. Clone the repository
 
-\`\`\`bash
+```bash
 git clone https://github.com/Zidanselawi/Human-Pose-Estimation.git
 cd Human-Pose-Estimation
-\`\`\`
+```
 
 ### 3. Create a virtual environment
 
 **Windows (PowerShell):**
 
-\`\`\`powershell
+```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-\`\`\`
+```
 
 **macOS / Linux:**
 
-\`\`\`bash
+```bash
 python3 -m venv .venv
 source .venv/bin/activate
-\`\`\`
+```
 
 ### 4. Install dependencies
 
-\`\`\`bash
+```bash
 python -m pip install --upgrade pip
 pip install -r requirements.txt
-\`\`\`
+```
 
 ## Run the Examples
 
@@ -98,23 +98,23 @@ Run the scripts from the repository root:
 
 **Basic pose estimation:**
 
-\`\`\`bash
+```bash
 python PoseEstimationMin.py
-\`\`\`
+```
 
 **Pose detection with the reusable module:**
 
-\`\`\`bash
+```bash
 python OurAwesomePoseProject.py
-\`\`\`
+```
 
 **Biceps-curl repetition counter:**
 
-\`\`\`bash
+```bash
 python AiTrainerproject.py
-\`\`\`
+```
 
-The examples read their sample videos from the \`PoseVideos/\` and \`AiTrainer/\` directories.
+The examples read their sample videos from the `PoseVideos/` and `AiTrainer/` directories.
 
 ## How It Works
 
